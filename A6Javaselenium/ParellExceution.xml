@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests">
+  <test thread-count="5" name="Test1">
+    <classes>
+      <class name="org.automation.ParellExceution.Hardik"/>
+      <class name="org.automation.ParellExceution.Jaiswal"/>
+      <class name="org.automation.ParellExceution.Rohit"/>
+      <class name="org.automation.ParellExceution.JaspritB"/>
+    </classes>
+    </test>
+    <test thread-count="5" name="Test2">
+    <classes>
+      <class name="org.automation.ParellExceution.Jitesh"/>
+      <class name="org.automation.ParellExceution.Kuldeep"/>
+      <class name="org.automation.ParellExceution.Virat"/>
+      <class name="org.automation.ParellExceution.Dhoni"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+

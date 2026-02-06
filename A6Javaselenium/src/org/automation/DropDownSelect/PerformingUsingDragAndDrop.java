@@ -1,0 +1,27 @@
+package org.automation.DropDownSelect;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+
+public class PerformingUsingDragAndDrop
+{
+  public static void main(String[] args) throws InterruptedException {
+	WebDriver driver = new ChromeDriver();
+	driver.manage().window().maximize();
+	driver.get("https://www.reliancedigital.in/");
+	 driver.findElement(By.xpath("//button[@class=\"No thanks\"]")).click();
+	 driver.findElement(By.xpath
+      ("//input[contains(@placeholder,'Search ') and @aria-label]")).sendKeys("mobiles",Keys.ENTER);
+	 Thread.sleep(8000);
+      WebElement slider = driver.findElement(By.xpath("(//div[text()=' Price ']/../..// div[@class= 'vue-slider-dot-handle'])[1]"));
+      Actions actions = new Actions(driver);
+      Thread.sleep(4000);
+      actions.dragAndDropBy(slider, 80, 0).perform();
+      Thread.sleep(7000);
+      actions.dragAndDropBy(slider, -80, 0).perform();
+}
+}

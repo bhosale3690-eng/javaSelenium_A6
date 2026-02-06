@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <groups>
+  <run>
+    <include name="marathi"></include>
+    <include name="kanada"></include>
+  </run>
+  </groups>
+    <classes>
+      <class name="org.automation.GroupExceution.Yesh"/>
+      <class name="org.automation.GroupExceution.SRK"/>
+      <class name="org.automation.GroupExceution.Vicky"/>
+      <class name="org.automation.GroupExceution.Alluarjun"/>
+      <class name="org.automation.GroupExceution.Ashokmama"/>
+      <class name="org.automation.GroupExceution.Laxshyaaa"/>
+      <class name="org.automation.GroupExceution.MaheshBabu"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
