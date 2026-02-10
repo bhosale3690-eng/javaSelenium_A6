@@ -17,10 +17,12 @@ public class BasePage
  @FindBy(partialLinkText = "Electronics")private WebElement ElectrickLink; 
  @FindBy(xpath = "//a[text()='Log out']")private WebElement LogoutLink;
 
+ WebDriver driver;
 //INTTILAZATION
 public BasePage(WebDriver driver) 
 //to save the addres of cureent object 
 {
+	this.driver = driver;
 	PageFactory.initElements(driver,this);
 }
 // utilization

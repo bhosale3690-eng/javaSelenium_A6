@@ -9,8 +9,8 @@ import java.util.Properties;
 import org.apache.poi.EncryptedDocumentException;
 import org.apache.poi.ss.usermodel.Workbook;
 import org.apache.poi.ss.usermodel.WorkbookFactory;
+import static org.automation.ModularFrameWorkPOM.FrameWorkConstants.*;
 
-import static org.automation.genericUtilities.FrameWorkConstants.*;
 /**
  * The class file is maninly used to interact with the file and getch the test Data 
  * nedded for Autoamtion Application

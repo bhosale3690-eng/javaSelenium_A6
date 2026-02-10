@@ -2,7 +2,6 @@ package org.automation.ModularFrameWorkPOM;
 
 import java.time.Duration;
 
-import org.automation.HomeWorkMethods.Flib;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
@@ -18,7 +17,6 @@ public class BaseTest {
 	@BeforeClass
 	public void browserSetUp()
 	{
-		WebDriver driver = new ChromeDriver();
 		String browserName = Flib.getpropertyValue("Chrome");
 		String url= Flib.getpropertyValue("url");
 		
